@@ -1,6 +1,22 @@
+# Core ML libraries
 torch
+torchvision
+torchaudio
+
+# Data manipulation and analysis
 pandas
-matplotlib
-scikit-learn
 numpy
+
+# Visualization
+matplotlib
 seaborn
+
+# Machine learning utilities
+scikit-learn
+
+# Progress bars
+tqdm
+
+# Jupyter notebook support
+jupyter
+ipykernel
